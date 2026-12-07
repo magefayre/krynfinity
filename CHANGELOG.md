@@ -1,3 +1,5 @@
+## [1.2.71](https://github.com/magefayre/krynfinity/compare/v1.2.70...v1.2.71) (2026-12-07)
+
 ## [1.2.66](https://github.com/magefayre/krynfinity/compare/v1.2.65...v1.2.66) (2026-11-14)
 
 ## [1.2.65](https://github.com/magefayre/krynfinity/compare/v1.2.64...v1.2.65) (2026-11-11)
