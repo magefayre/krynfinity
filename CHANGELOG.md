@@ -1,3 +1,9 @@
+## [1.2.79](https://github.com/magefayre/krynfinity/compare/v1.2.78...v1.2.79) (2026-12-21)
+
+### Bug Fixes
+
+* **deps:** update dependency @newhighsco/press-start to v2.10.1 ([#337](https://github.com/magefayre/krynfinity/issues/337)) ([0aa39de](https://github.com/magefayre/krynfinity/commit/0aa39de3a1bb47afd1845ce0881cd50b5528fc72))
+
 ## [1.2.78](https://github.com/magefayre/krynfinity/compare/v1.2.77...v1.2.78) (2026-12-19)
 
 ## [1.2.77](https://github.com/magefayre/krynfinity/compare/v1.2.76...v1.2.77) (2026-12-17)
