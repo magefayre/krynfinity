@@ -1,3 +1,9 @@
+## [1.2.81](https://github.com/magefayre/krynfinity/compare/v1.2.80...v1.2.81) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** update dependency sass to v2.3.0 ([#340](https://github.com/magefayre/krynfinity/issues/340)) ([c135a3b](https://github.com/magefayre/krynfinity/commit/c135a3b653b4d9c13ea200b9e5cd78a091bc236a))
+
 ## [1.2.80](https://github.com/magefayre/krynfinity/compare/v1.2.79...v1.2.80) (2026-12-21)
 
 ### Bug Fixes
